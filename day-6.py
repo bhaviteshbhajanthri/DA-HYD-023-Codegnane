@@ -1,0 +1,2 @@
+a=bablu
+print(a)
