@@ -3,7 +3,7 @@
 #Strings are Immutable,Ordered,Indexed Collection
 #space is also a character
 name = 'codegnan'
-'''print(name)
+print(name)
 print(type(name))
 print(let(name)) #len -->returns the number of items in container
 
@@ -17,7 +17,7 @@ print(name[5])
 print(name[-1]) #it returns last charater
 print(name[-3])
 print(name[-33]) #indexerror
-
+'''
 #Sliceing -->We can access grpup of characters(objects)
 #we use [start:end] default --> is included,end is excluded
 
@@ -92,7 +92,7 @@ names = "Codegnan"
 print(len(name))
 print(min(name)) #alphabetical order ASCII orderning
 print(ord('A'))
-'''
+
 
 #Methods on String --> Cas-conversions,Finding/Searching...
 name = 'Codegnan data'
